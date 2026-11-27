@@ -1,3 +1,4 @@
+//Real Madrid 2026/27
 Algoritmo equipo
     Dimension jugadores[27]
     
@@ -10,19 +11,19 @@ Algoritmo equipo
     jugadores[7]  <- 'Vini Jr.'
     jugadores[8]  <- 'Valverde'
     jugadores[9]  <- 'Endrick'
-    jugadores[10] <- 'Mbappé'
+    jugadores[10] <- 'MbappÃ©'
     jugadores[11] <- 'Rodrygo'
     jugadores[12] <- 'Trent'
     jugadores[13] <- 'Lunin'
     jugadores[14] <- 'Tchouameni'
-    jugadores[15] <- 'Arda Güler'
-    jugadores[16] <- 'Konaté'
+    jugadores[15] <- 'Arda GÃ¼ler'
+    jugadores[16] <- 'KonatÃ©'
     jugadores[17] <- 'Cucurella'
     jugadores[18] <- 'Carreras'
-    jugadores[19] <- 'Carlos Espí'
+    jugadores[19] <- 'Carlos EspÃ­'
     jugadores[20] <- 'Bernardo'
     jugadores[21] <- 'Brahim'
-    jugadores[22] <- 'Rüdiger'
+    jugadores[22] <- 'RÃ¼diger'
     jugadores[23] <- 'Mendy'
     jugadores[24] <- 'Dumfries'
     jugadores[25] <- 'Yan Diomande'
